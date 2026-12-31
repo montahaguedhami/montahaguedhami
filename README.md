@@ -17,9 +17,16 @@ I’m Montaha, a software engineer who works across UX/UI, frontend and backend 
 
 ## How I contribute
 
-- **Product and interface:** UX/UI, JavaScript, Angular, and React.
-- **Backend and APIs:** Spring Boot, Laravel, and FastAPI.
-- **Quality and delivery:** automated tests, CI/CD, SonarQube, Jenkins, Docker, and deployment.
+- **Product and interface:** UX/UI and frontend features.
+- **Backend and APIs:** backend services and REST APIs.
+- **Quality and delivery:** automated tests, CI/CD, and deployment.
+
+## Built with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolchain-dark.svg">
+  <img src="assets/toolchain-light.svg" width="100%" alt="Technologies: UX/UI, JavaScript, Angular, React, Spring Boot, Laravel, FastAPI, CI/CD, SonarQube, Jenkins, and Docker">
+</picture>
 
 ## Selected team projects
 
@@ -41,23 +48,25 @@ A finished team demo for water-service management; it is not a live service.
 
 **Stack:** Laravel 12 · PHP 8.2 · REST APIs · Docker
 
+### More team projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <picture>
+      <a href="https://github.com/montahaguedhami/DevWave-5TWIN4-SolarX"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/solarx-dark.svg">
         <img src="assets/solarx-light.svg" width="100%" alt="SolarX project areas: maintenance, incidents, and energy data">
-      </picture>
+      </picture></a>
       <h3><a href="https://github.com/montahaguedhami/DevWave-5TWIN4-SolarX">SolarX</a></h3>
       <p><strong>Team project · React · FastAPI</strong></p>
       <p>A solar monitoring platform for production, consumption, savings, and environmental impact.</p>
       <p><strong>My contribution:</strong> maintenance and incident features across the interface and API, plus the SolarX ontology database.</p>
     </td>
     <td width="50%" valign="top">
-      <picture>
+      <a href="https://github.com/MrabetSarra/hackflow_5TWIN4"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/hackflow-dark.svg">
         <img src="assets/hackflow-light.svg" width="100%" alt="HackFlow career-opportunity flow: publish offers, match skills, and track applications">
-      </picture>
+      </picture></a>
       <h3><a href="https://github.com/MrabetSarra/hackflow_5TWIN4">HackFlow</a></h3>
       <p><strong>Team project · Django · Python</strong></p>
       <p>A team platform with career-opportunity workflows for students and organizers.</p>
@@ -65,3 +74,10 @@ A finished team demo for water-service management; it is not a live service.
     </td>
   </tr>
 </table>
+
+## The build loop
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/build-loop-dark.svg">
+  <img src="assets/build-loop-light.svg" width="100%" alt="Decorative animated grid and flow line for design, build, test, and ship; not GitHub contribution statistics">
+</picture>
